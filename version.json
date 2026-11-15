@@ -1,5 +1,5 @@
 {
-  "version": "1.0.48",
-  "datum": "2026-11-11",
-  "hinweis": "Neu im Sims-4-Konverter: Ausschnitte (z. B. V-Ausschnitt) werden entlang der durchsichtigen Texturkante geschnitten und sind glatt statt gezackt; die vom Konverter erzeugten Hautteile folgen im Viewer wieder dem Hautton"
+  "version": "1.0.49",
+  "datum": "2026-11-15",
+  "hinweis": "Neu: Kleidungsliste mit Filtern und Kacheln, Alt gedrückt halten und über ein Teil fahren zeigt es als Vorschau auf der Figur, aufgeräumte Kopfzeile und Leiste, kompakte Animationsliste (Klick öffnet sie zum Bearbeiten im Editor)"
 }
