@@ -1,5 +1,5 @@
 {
-  "version": "1.0.50",
-  "datum": "2026-11-19",
-  "hinweis": "Neu: Kleidungs-Texturen gestalten (Knopf „Textur gestalten“ in der Variantenleiste): Ebenen mit Bildern, Text, Formen und Pinsel, Spiegeln, Mehrfachauswahl, Projekte speichern, Export als PNG; der Bearbeiten- und der Blender-Knopf sind entfernt"
+  "version": "1.0.51",
+  "datum": "2026-12-03",
+  "hinweis": "Neu: Props verkleinern oder vergrößern und als neues Prop für Menyoo speichern (Props-Feld, unter „Größe“); behoben: Die Kollision aus dem Prop-Konverter war oberhalb der halben Höhe abgeschnitten (betroffene Props neu konvertieren)"
 }
