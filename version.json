@@ -1,5 +1,5 @@
 {
-  "version": "1.0.51",
+  "version": "1.0.52",
   "datum": "2026-12-03",
-  "hinweis": "Neu: Props verkleinern oder vergrößern und als neues Prop für Menyoo speichern (Props-Feld, unter „Größe“); behoben: Die Kollision aus dem Prop-Konverter war oberhalb der halben Höhe abgeschnitten (betroffene Props neu konvertieren)"
+  "hinweis": "Neu: „Einzeln speichern“ im Props-Feld legt ein Prop mit passender .ytyp (auch als Text), .ytd und allen Texturen als .dds in den Ordner Prop-Einzeln"
 }
