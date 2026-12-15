@@ -1,5 +1,5 @@
 {
-  "version": "1.0.52",
-  "datum": "2026-12-03",
-  "hinweis": "Neu: „Einzeln speichern“ im Props-Feld legt ein Prop mit passender .ytyp (auch als Text), .ytd und allen Texturen als .dds in den Ordner Prop-Einzeln"
+  "version": "1.0.53",
+  "datum": "2026-12-15",
+  "hinweis": "Neu: Mehr als zwei Figuren gleichzeitig. Mit „+“ neben der Figurenliste kommen bis zu 8 Peds dazu, jede mit eigener Kleidung, Animation und eigenen Props."
 }
