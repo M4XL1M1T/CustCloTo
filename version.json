@@ -1,5 +1,5 @@
 {
-  "version": "1.0.56",
-  "datum": "2026-12-15",
-  "hinweis": "Neu: Dein Auto aus „Fahrzeuge“ lässt sich in die Welt stellen. Dazu ein Knopf „Leistung“ (zeigt, warum die Grafikkarte ausgelastet ist) und ein FPS-Limit in den Einstellungen. Behoben: Die Welt verschwand, nachdem man ein Auto geladen hatte."
+  "version": "1.0.57",
+  "datum": "2026-12-17",
+  "hinweis": "Neu: Welt mit deutlich besserer Grafik (Spiellicht, HDR, Schatten in Ecken, Nachtlichter, mehr Details) und schneller. Karte zum Teleportieren. Regler „Haut glätten“ gegen Pixel im Gesicht. Aufgeräumtes Design und Einstellungen. Behoben: Artefakte an der Figur."
 }
