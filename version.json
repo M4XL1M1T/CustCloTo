@@ -1,5 +1,5 @@
 {
-  "version": "1.0.57",
-  "datum": "2026-12-17",
-  "hinweis": "Neu: Welt mit deutlich besserer Grafik (Spiellicht, HDR, Schatten in Ecken, Nachtlichter, mehr Details) und schneller. Karte zum Teleportieren. Regler „Haut glätten“ gegen Pixel im Gesicht. Aufgeräumtes Design und Einstellungen. Behoben: Artefakte an der Figur."
+  "version": "1.0.58",
+  "datum": "2026-12-19",
+  "hinweis": "Neu: Kleidungsliste mit 3D-Vorschaubildern, Kategorie-Symbolen und Vorschau beim Darüberfahren (auch bei Texturen und Animationen), Entfernen mit × und Strg+Z. Animationen im Raster. Statusseite. Server aufgeräumt: schneller Start, ruhigere Anzeige, weniger Ruckler."
 }
