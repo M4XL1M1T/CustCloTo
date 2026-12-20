@@ -1,5 +1,5 @@
 {
-  "version": "1.0.59",
+  "version": "1.0.60",
   "datum": "2026-12-20",
-  "hinweis": "Neu: Körper-Reiter mit Teileliste (Filter, Vorschau beim Darüberfahren, Ordnergruppen, × zum Entfernen). Anpassen-Editor: Anpassen in Bewegung und Skinning-Prüfung mit Fortschrittsbalken und Abbrechen, Regler Form erhalten, Panel Getragen links."
+  "hinweis": "Neu: Textur gestalten für Kleidung mit Teile-Modus (umschaltbar): Teile der Textur anklicken, Bild darauf ziehen und an der Kontur zuschneiden. Teil unter der Maus leuchtet in der Textur und auf der Figur, die Figur steht neben dem Editor."
 }
