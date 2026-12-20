@@ -1,5 +1,5 @@
 {
-  "version": "1.0.58",
-  "datum": "2026-12-19",
-  "hinweis": "Neu: Kleidungsliste mit 3D-Vorschaubildern, Kategorie-Symbolen und Vorschau beim Darüberfahren (auch bei Texturen und Animationen), Entfernen mit × und Strg+Z. Animationen im Raster. Statusseite. Server aufgeräumt: schneller Start, ruhigere Anzeige, weniger Ruckler."
+  "version": "1.0.59",
+  "datum": "2026-12-20",
+  "hinweis": "Neu: Körper-Reiter mit Teileliste (Filter, Vorschau beim Darüberfahren, Ordnergruppen, × zum Entfernen). Anpassen-Editor: Anpassen in Bewegung und Skinning-Prüfung mit Fortschrittsbalken und Abbrechen, Regler Form erhalten, Panel Getragen links."
 }
