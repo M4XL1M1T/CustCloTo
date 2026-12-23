@@ -1,5 +1,5 @@
 {
-  "version": "1.0.60",
-  "datum": "2026-12-20",
-  "hinweis": "Neu: Textur gestalten für Kleidung mit Teile-Modus (umschaltbar): Teile der Textur anklicken, Bild darauf ziehen und an der Kontur zuschneiden. Teil unter der Maus leuchtet in der Textur und auf der Figur, die Figur steht neben dem Editor."
+  "version": "1.0.61",
+  "datum": "2026-12-23",
+  "hinweis": "Neu: Nagel-Studio (Form, Muster, Steinchen, eigenes Bild, als eigenes Teil speichern). Kamerafahrt mit Zeitleiste, Effekten und Videoausgabe (braucht ffmpeg). Körper-Editor mit feineren Reglern, Figurtypen und Haut-Seite. Welt lädt deutlich schneller, mit Gras, Licht und Farben näher am Spiel und „Ins Spiel“. Weniger Speicherverbrauch."
 }
