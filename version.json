@@ -1,5 +1,5 @@
 {
-  "version": "1.0.62",
+  "version": "1.0.63",
   "datum": "2026-12-23",
-  "hinweis": "Neu: Outfits speichern und wieder anziehen, mit angepassten Teilen, Texturen, Körper und XML (Knopf „Outfits“). Kleidung anpassen überarbeitet: sauberere Passform und Regler „Angleichen“. Textur gestalten: Pinsel, Füllen und Formen wirken nur auf die ausgewählten Teile, UV-Linien auch bei Körpern. Körper-Texturen schärfer, eigene Körper werden besser unterstützt."
+  "hinweis": "Neu: Dünne Stoffe wie Strumpfhosen werden bei Kleidung halb durchsichtig angezeigt, statt fleckig oder grau."
 }
