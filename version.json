@@ -1,5 +1,5 @@
 {
-  "version": "1.0.61",
+  "version": "1.0.62",
   "datum": "2026-12-23",
-  "hinweis": "Neu: Nagel-Studio (Form, Muster, Steinchen, eigenes Bild, als eigenes Teil speichern). Kamerafahrt mit Zeitleiste, Effekten und Videoausgabe (braucht ffmpeg). Körper-Editor mit feineren Reglern, Figurtypen und Haut-Seite. Welt lädt deutlich schneller, mit Gras, Licht und Farben näher am Spiel und „Ins Spiel“. Weniger Speicherverbrauch."
+  "hinweis": "Neu: Outfits speichern und wieder anziehen, mit angepassten Teilen, Texturen, Körper und XML (Knopf „Outfits“). Kleidung anpassen überarbeitet: sauberere Passform und Regler „Angleichen“. Textur gestalten: Pinsel, Füllen und Formen wirken nur auf die ausgewählten Teile, UV-Linien auch bei Körpern. Körper-Texturen schärfer, eigene Körper werden besser unterstützt."
 }
