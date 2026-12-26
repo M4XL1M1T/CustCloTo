@@ -1,5 +1,5 @@
 {
-  "version": "1.0.64",
+  "version": "1.0.65",
   "datum": "2026-12-26",
-  "hinweis": "Neu: Bereich MLO für eigene Innenräume, Discord-Export, Kamerafahrt mit Laufwegen, Musik, Text und Vorlagen, Texturbuchstaben per Ziehen tauschen, kompakte Kopfzeile, neue Seite für Sims-4-Props und Korrekturen bei Haaren, Hautton und Prop-Texturen."
+  "hinweis": "Neu: Dateien optimieren (Texturen in .ytd, .ydr, .ydd und .yft verkleinern), Knopf „Verkleinern“ direkt in der Textur-Leiste und Dateigröße an jeder Textur."
 }
