@@ -1,5 +1,5 @@
 {
-  "version": "1.0.66",
+  "version": "1.0.67",
   "datum": "2026-12-29",
-  "hinweis": "Neu: Bilder direkt auf Props ziehen und Prop-Texturen gestalten, „Alle Farben speichern“ legt ein Prop in allen Farben als fertiges Menyoo-Paket in einen Ordner. Dazu der Bereich GIF, die Spielansicht (Knopf „GTA“), eigene Hüte, Brillen und Schmuck im MaxMenu-Paket sowie Lippen- und Haarfarben wie im Spiel."
+  "hinweis": "Neu: Prop-Farben unten in der Leiste per Haken auswählen und zusammen speichern, dazu die Texte für def_props.ytyp und FavouriteProps.xml zum Kopieren. Der Ordner öffnet sich nach dem Speichern von selbst. Behoben: „Öffnen“ und „Auswählen“ bei Ordnern, Bildprogramm und „In Blender öffnen“ gingen nicht mehr."
 }
